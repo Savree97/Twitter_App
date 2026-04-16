@@ -27,13 +27,13 @@
 
 ---
 
-## 📱 App Preview
+## 📱 App Preview  
 
 <p align="center">
-  <img src="screenshots/login.png" width="250"/>
+  <img src="screenshots/login.png" width="250" style="margin-right: 20px;"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="screenshots/feed.png" width="250"/>
 </p>
-
 ---
 
 ## ⚙️ How It Works
@@ -101,10 +101,12 @@ screenshots/
 
 ---
 
-## 👩‍💻 Author
+## 👩‍💻 Author  
 
-**Savree Dohar**
-🔗 GitHub: https://github.com/Savree97
+**Savree Dohar**  
+
+🔗 GitHub:  
+https://github.com/Savree97  
 
 ---
 
